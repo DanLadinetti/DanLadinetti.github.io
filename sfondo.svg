@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1055"/>
+      <stop offset="0.45" stop-color="#d94f2b"/>
+      <stop offset="0.75" stop-color="#ff9a3c"/>
+      <stop offset="1" stop-color="#ffd27a"/>
+    </linearGradient>
+    <radialGradient id="sole" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4d6"/>
+      <stop offset="0.6" stop-color="#ffcf70"/>
+      <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nebbia" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffd9a0" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#cielo)"/>
+
+  <!-- linee di velocità -->
+  <g stroke="#fff" stroke-opacity="0.12" stroke-width="2">
+    <line x1="1100" y1="380" x2="1600" y2="40"/><line x1="1100" y1="380" x2="1600" y2="160"/>
+    <line x1="1100" y1="380" x2="1600" y2="300"/><line x1="1100" y1="380" x2="1600" y2="470"/>
+    <line x1="1100" y1="380" x2="1450" y2="0"/><line x1="1100" y1="380" x2="1250" y2="0"/>
+    <line x1="1100" y1="380" x2="900" y2="0"/><line x1="1100" y1="380" x2="700" y2="0"/>
+  </g>
+
+  <!-- sole al tramonto -->
+  <circle cx="1100" cy="380" r="230" fill="url(#sole)"/>
+  <circle cx="1100" cy="380" r="120" fill="#fff1cf"/>
+
+  <!-- nuvole a pennellate -->
+  <g fill="#ffe3b8" fill-opacity="0.85">
+    <path d="M150 230 q60 -40 130 -10 q50 -40 120 -5 q70 -15 90 30 q-150 20 -340 -15z"/>
+    <path d="M820 150 q50 -30 110 -5 q40 -30 100 0 q60 -10 70 25 q-130 15 -280 -20z"/>
+    <path d="M1280 260 q50 -35 115 -8 q45 -35 105 -3 q65 -10 80 28 q-140 18 -300 -17z"/>
+  </g>
+
+  <!-- montagne lontane -->
+  <path d="M0 620 L180 470 L300 560 L470 400 L640 560 L760 480 L920 590 L1080 460 L1240 570 L1400 450 L1600 600 V900 H0z"
+        fill="#7a2c3a" fill-opacity="0.75"/>
+  <!-- montagne vicine -->
+  <path d="M0 720 L140 600 L260 680 L420 560 L560 690 L700 620 L860 730 L1020 610 L1180 710 L1330 600 L1480 690 L1600 640 V900 H0z"
+        fill="#3a1630"/>
+
+  <!-- villaggio di tetti in sagoma -->
+  <g fill="#1c0b1c">
+    <path d="M60 900 V790 h40 l-60 -40 h160 l-60 40 h40 V900z"/>
+    <path d="M260 900 V770 h30 l-50 -45 h140 l-50 45 h30 V900z"/>
+    <path d="M420 900 V805 h50 l-70 -38 h190 l-70 38 h50 V900z"/>
+    <path d="M1180 900 V780 h40 l-60 -42 h170 l-60 42 h40 V900z"/>
+    <path d="M1380 900 V800 h35 l-55 -40 h150 l-55 40 h35 V900z"/>
+    <rect x="0" y="860" width="1600" height="40"/>
+  </g>
+
+  <!-- shuriken in volo -->
+  <g fill="#1c0b1c" opacity="0.85">
+    <g transform="translate(520 300) rotate(15)">
+      <path d="M0 -26 L6 -6 L26 0 L6 6 L0 26 L-6 6 L-26 0 L-6 -6z"/><circle r="4" fill="#ff9a3c"/>
+    </g>
+    <g transform="translate(610 250) rotate(40) scale(0.7)">
+      <path d="M0 -26 L6 -6 L26 0 L6 6 L0 26 L-6 6 L-26 0 L-6 -6z"/><circle r="4" fill="#ff9a3c"/>
+    </g>
+  </g>
+
+  <!-- foglie che volano -->
+  <g fill="#8fd16a" fill-opacity="0.8">
+    <path d="M300 420 q20 -18 40 0 q-20 18 -40 0z" transform="rotate(-20 320 420)"/>
+    <path d="M700 520 q16 -14 32 0 q-16 14 -32 0z" transform="rotate(25 716 520)"/>
+    <path d="M1460 520 q18 -16 36 0 q-18 16 -36 0z" transform="rotate(-35 1478 520)"/>
+    <path d="M900 330 q14 -12 28 0 q-14 12 -28 0z" transform="rotate(10 914 330)"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#nebbia)"/>
+</svg>
