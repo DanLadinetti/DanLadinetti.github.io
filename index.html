@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le app di Daniele Ladinetti</title>
+<meta name="description" content="Tutte le app per iPhone, iPad e Mac di Daniele Ladinetti.">
+<link rel="icon" href="icone/dock-finestre.png">
+<style>
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --ink: #1d1d1f; --muted: #6e6e73;
+    --line: #e3e3e8; --accent: #0071e3; --accent-ink: #ffffff; --chip: #f0f0f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000; --card: #1c1c1e; --ink: #f5f5f7; --muted: #a1a1a6;
+            --line: #2c2c2e; --accent: #2997ff; --chip: #2c2c2e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  header { text-align: center; padding: 72px 24px 40px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px; }
+  header p { color: var(--muted); font-size: 21px; margin: 0 auto; max-width: 620px; }
+  nav { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
+  nav button { border: 1px solid var(--line); background: var(--card); color: var(--ink);
+               font: inherit; font-size: 15px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
+  nav button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  main { max-width: 1120px; margin: 0 auto; padding: 0 24px 80px;
+         display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .app { background: var(--card); border-radius: 22px; padding: 26px; display: flex; flex-direction: column;
+         box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 24px rgba(0,0,0,.05); }
+  .top { display: flex; gap: 16px; align-items: center; margin-bottom: 14px; }
+  .top img { width: 72px; height: 72px; border-radius: 16px; flex: none;
+             box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
+  .top h2 { font-size: 20px; line-height: 1.2; margin: 0 0 4px; }
+  .chip { display: inline-block; font-size: 13px; color: var(--muted); background: var(--chip);
+          padding: 2px 10px; border-radius: 999px; }
+  .app p { color: var(--muted); margin: 0 0 20px; flex: 1; }
+  .actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .btn { background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600;
+         font-size: 15px; padding: 9px 18px; border-radius: 999px; }
+  .btn:hover { filter: brightness(1.08); }
+  .link { color: var(--accent); text-decoration: none; font-size: 15px; }
+  .link:hover { text-decoration: underline; }
+  .app[hidden] { display: none; }
+  .nota { font-size: 14px; margin: 16px 0 0 !important; flex: 0 !important; }
+  .nota code { color: var(--ink); font-size: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 24px 48px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Le mie app</h1>
+  <p>App semplici e curate per iPhone, iPad, Mac e Fire TV. Scegli quella che ti serve e scaricala.</p>
+  <nav aria-label="Filtra per dispositivo">
+    <button type="button" data-f="tutte" aria-pressed="true">Tutte</button>
+    <button type="button" data-f="iphone" aria-pressed="false">iPhone e iPad</button>
+    <button type="button" data-f="mac" aria-pressed="false">Mac</button>
+    <button type="button" data-f="firetv" aria-pressed="false">Fire TV</button>
+  </nav>
+</header>
+
+<main>
+  <article class="app" data-d="mac">
+    <div class="top"><img src="icone/dock-finestre.png" alt="">
+      <div><h2>Dock Finestre</h2><span class="chip">Mac · Utility</span></div></div>
+    <p>Il Dock del Mac che funziona come la barra di Windows: clic per ridurre a icona e riaprire, anteprima delle finestre al passaggio del mouse.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/DanLadinetti/DockFinestre/releases/latest/download/DockFinestre.dmg">Scarica per Mac</a>
+      <a class="link" href="https://github.com/DanLadinetti/DockFinestre">Scopri di più</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/dendere-scadenzario.png" alt="">
+      <div><h2>Dendere Scadenzario</h2><span class="chip">iPhone · Produttività</span></div></div>
+    <p>Ti ricorda tutto quello che scade: bollo e assicurazione dell'auto, revisione, bollette, documenti, abbonamenti, visite mediche e garanzie.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/dendere-scadenzario/id6834526286">Scarica sull'App Store</a>
+      <a class="link" href="https://danladinetti.github.io/dendere-scadenzario/supporto.html">Supporto</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/dendere-radio.png" alt="">
+      <div><h2>Dendere Radio</h2><span class="chip">iPhone e iPad · Musica</span></div></div>
+    <p>La radiosveglia che ti sveglia con la tua radio preferita o con il tuo podcast, senza premere nessun tasto, come una volta.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/dendere-radio/id6833900852">Scarica sull'App Store</a>
+      <a class="link" href="https://danladinetti.github.io/dendere-radio/supporto.html">Supporto</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/invader-radar-mappa-e-avvisi.png" alt="">
+      <div><h2>Invader Radar</h2><span class="chip">iPhone · Mappe e avvisi</span></div></div>
+    <p>Il telefono ti avvisa quando passi vicino a un invader che non hai ancora flashato, a Parigi, Roma, Londra e in tante altre città.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/invader-radar-mappa-e-avvisi/id6840758347">Scarica sull'App Store</a>
+      <a class="link" href="https://danladinetti.github.io/invader-radar/supporto.html">Supporto</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/foto-al-sicuro.png" alt="">
+      <div><h2>Foto al Sicuro</h2><span class="chip">iPhone · Foto e video</span></div></div>
+    <p>Copia in automatico foto e video dell'iPhone sul tuo NAS di casa: Synology, QNAP, UGREEN, Nextcloud o qualsiasi server WebDAV.<br><strong>Serve un NAS o un server con WebDAV.</strong></p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/foto-al-sicuro/id6837834656">Scarica sull'App Store</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/inquilino-sicuro.png" alt="">
+      <div><h2>Inquilino Sicuro</h2><span class="chip">iPhone · Casa</span></div></div>
+    <p>Prima di firmare un affitto, scopri com'è il proprietario: recensioni anonime di chi ha già vissuto in quella casa, in tutta Italia.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/inquilino-sicuro/id6838090551">Scarica sull'App Store</a>
+      <a class="link" href="https://danladinetti.github.io/inquilino-sicuro/">Supporto</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone">
+    <div class="top"><img src="icone/gorei-spiriti-elementali.png" alt="">
+      <div><h2>Gorei – Spiriti elementali</h2><span class="chip">iPhone · Giochi</span></div></div>
+    <p>Un animaletto virtuale da accudire: scegli il tuo spirito tra cinque elementi, guardalo nascere dall'uovo e crescilo giorno dopo giorno.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/gorei-spiriti-elementali/id6835092844">Scarica sull'App Store</a>
+      <a class="link" href="https://danladinetti.github.io/gorei/supporto.html">Supporto</a>
+    </div>
+  </article>
+
+  <article class="app" data-d="iphone firetv">
+    <div class="top"><img src="icone/dendere-iptv.png" alt="">
+      <div><h2>Dendere IPTV</h2><span class="chip">iPhone, iPad e Fire TV · Intrattenimento</span></div></div>
+    <p>Un lettore semplice e veloce per le playlist IPTV del tuo provider. Non contiene canali: usa solo quelli che hai già.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/it/app/dendere-iptv/id6831948163">Scarica sull'App Store</a>
+      <a class="btn" href="https://github.com/DanLadinetti/dendere-iptv/releases/latest/download/DendereIPTV.apk">Scarica per Fire TV</a>
+      <a class="link" href="https://danladinetti.github.io/dendere-iptv/supporto.html">Supporto</a>
+    </div>
+    <p class="nota">Fire TV: installa l'app <em>Downloader</em> e apri questo indirizzo:<br><code>danladinetti.github.io/firetv</code></p>
+  </article>
+</main>
+
+<footer>© 2026 Daniele Ladinetti · <a href="https://apps.apple.com/it/developer/id6831948165">Tutte le app sull'App Store</a></footer>
+
+<script>
+  const buttons = document.querySelectorAll('nav button');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    buttons.forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('.app').forEach(a => {
+      a.hidden = b.dataset.f !== 'tutte' && !a.dataset.d.split(' ').includes(b.dataset.f);
+    });
+  }));
+</script>
+</body>
+</html>
