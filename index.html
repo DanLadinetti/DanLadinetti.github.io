@@ -47,7 +47,6 @@
   .nota { font-size: 14px; margin: 16px 0 0 !important; flex: 0 !important; }
   .nota code { color: var(--ink); font-size: 14px; }
   .nota { color: var(--muted); background: var(--chip); border-radius: 14px; padding: 14px 16px; }
-  .nota[hidden] { display: none; }
   .nota ol { margin: 8px 0; padding-left: 20px; }
   button.btn { border: 0; font-family: inherit; cursor: pointer; }
   footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 24px 48px; }
@@ -143,18 +142,11 @@
     <p>Un lettore semplice e veloce per le playlist IPTV del tuo provider. Non contiene canali: usa solo quelli che hai già.</p>
     <div class="actions">
       <a class="btn" href="https://apps.apple.com/it/app/dendere-iptv/id6831948163">Scarica sull'App Store</a>
-      <button type="button" class="btn" aria-expanded="false" aria-controls="firetv-iptv" onclick="const n=document.getElementById('firetv-iptv');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Scarica per Fire TV Stick</button>
       <a class="btn" href="https://github.com/DanLadinetti/dendere-iptv/releases/latest/download/DendereIPTV.apk">Scarica per Android</a>
       <a class="link" href="https://danladinetti.github.io/dendere-iptv/supporto.html">Supporto</a>
     </div>
-    <div class="nota" id="firetv-iptv" hidden>
-      <strong>Sulla Fire TV Stick:</strong>
-      <ol>
-        <li>Installa l'app <em>Downloader</em>, gratis nell'Appstore della Fire TV.</li>
-        <li>Aprila e scrivi il codice <code>5592619</code>, oppure l'indirizzo <a class="link" href="https://aftv.news/5592619">aftv.news/5592619</a>.</li>
-        <li>Premi <em>Vai</em>: Dendere IPTV si scarica. Poi premi <em>Installa</em>.</li>
-      </ol>
-      La prima volta la Fire TV chiede di consentire a Downloader di installare app: accetta.
+    <div class="nota">
+      <strong>Per la Fire TV Stick:</strong> apri l'app <em>Downloader</em> (gratis nell'Appstore della Fire TV), scrivi <code>5592619</code> nella barra di ricerca e premi <em>Vai</em>. Dendere IPTV si scarica: poi premi <em>Installa</em>.
     </div>
   </article>
 </main>
