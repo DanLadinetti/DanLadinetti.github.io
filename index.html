@@ -53,19 +53,19 @@
   button.btn { border: 0; font-family: inherit; cursor: pointer; }
 
   /* Schede a forma di tempio: tetto vero (illustrazione CC0 di rawpixel), colonne rosse, basamento di pietra */
-  main { row-gap: 240px; column-gap: 220px; padding: 190px 130px 100px;
+  main { row-gap: 240px; column-gap: 200px; padding: 210px 110px 100px;
          grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); }
   body { overflow-x: hidden; }
   .app { position: relative; overflow: visible; border-radius: 0;
          background: #fbf6ea; color: #2a2a2a;
          border: 2px solid #2b1d1a; border-left: 14px solid #e3735a; border-right: 14px solid #e3735a;
          box-shadow: inset 2px 0 0 #2b1d1a, inset -2px 0 0 #2b1d1a, 0 20px 30px rgba(30,10,30,.35); }
-  .app::before { content: ""; position: absolute; z-index: 2; left: -22%; right: -22%; bottom: calc(100% - 4px);
-         aspect-ratio: 1220 / 330; background: url(tetto-tempio.png) center bottom / 100% 100% no-repeat;
+  .app::before { content: ""; position: absolute; z-index: 2; left: -32.5%; right: -32.5%; bottom: calc(100% - 2px);
+         aspect-ratio: 1220 / 385; background: url(tetto-tempio.png) center bottom / 100% 100% no-repeat;
          pointer-events: none; }
   .app::after { content: ""; position: absolute; left: -22px; right: -22px; bottom: -22px; height: 20px;
          background: linear-gradient(#c9c5bb, #a7a39a); border: 2px solid #2b1d1a; border-radius: 2px; }
-  @media (max-width: 520px) { main { padding-left: 70px; padding-right: 70px; } }
+  @media (max-width: 520px) { main { padding-left: 80px; padding-right: 80px; } }
   .app p { color: #5a5550; }
   .app .chip { background: #f3e1d6; color: #8a3f2c; }
   footer { text-align: center; color: rgba(255,255,255,.85); font-size: 14px; padding: 0 24px 48px; }
