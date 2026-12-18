@@ -3,79 +3,243 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le app di Daniele Ladinetti</title>
-<meta name="description" content="Tutte le app per iPhone, iPad e Mac di Daniele Ladinetti.">
+<title>Le app di Daniele Ladinetti — iPhone, iPad, Mac, Android e Fire TV</title>
+<meta name="description" content="App semplici e curate per iPhone, iPad, Mac, Android e Fire TV: scadenzario, radiosveglia, backup foto su NAS, IPTV, giochi e utility. Tutte gratuite da provare.">
+<meta name="author" content="Daniele Ladinetti">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://danladinetti.github.io/">
+<meta name="theme-color" content="#2a1a1a">
 <link rel="icon" href="icone/dock-finestre.png">
+
+<!-- Open Graph / condivisione social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Le app di Daniele Ladinetti">
+<meta property="og:title" content="Le mie app — iPhone, iPad, Mac, Android e Fire TV">
+<meta property="og:description" content="App semplici e curate: scadenzario, radiosveglia, backup foto su NAS, IPTV, giochi e utility.">
+<meta property="og:url" content="https://danladinetti.github.io/">
+<meta property="og:image" content="https://danladinetti.github.io/sfondo.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Le mie app — iPhone, iPad, Mac, Android e Fire TV">
+<meta name="twitter:description" content="App semplici e curate: scadenzario, radiosveglia, backup foto su NAS, IPTV, giochi e utility.">
+<meta name="twitter:image" content="https://danladinetti.github.io/sfondo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Le app di Daniele Ladinetti",
+  "itemListElement": [
+    {"@type":"SoftwareApplication","name":"Dock Finestre","applicationCategory":"Utility","operatingSystem":"macOS","url":"https://github.com/DanLadinetti/DockFinestre"},
+    {"@type":"SoftwareApplication","name":"Dendere Scadenzario","applicationCategory":"Productivity","operatingSystem":"iOS","url":"https://apps.apple.com/it/app/dendere-scadenzario/id6834526286"},
+    {"@type":"SoftwareApplication","name":"Dendere Radio","applicationCategory":"Music","operatingSystem":"iOS, iPadOS","url":"https://apps.apple.com/it/app/dendere-radio/id6833900852"},
+    {"@type":"SoftwareApplication","name":"Invader Radar","applicationCategory":"Travel","operatingSystem":"iOS","url":"https://apps.apple.com/it/app/invader-radar-mappa-e-avvisi/id6840758347"},
+    {"@type":"SoftwareApplication","name":"Foto al Sicuro","applicationCategory":"Photo & Video","operatingSystem":"iOS","url":"https://apps.apple.com/it/app/foto-al-sicuro/id6837834656"},
+    {"@type":"SoftwareApplication","name":"Inquilino Sicuro","applicationCategory":"Lifestyle","operatingSystem":"iOS","url":"https://apps.apple.com/it/app/inquilino-sicuro/id6838090551"},
+    {"@type":"SoftwareApplication","name":"Gorei – Spiriti elementali","applicationCategory":"Game","operatingSystem":"iOS","url":"https://apps.apple.com/it/app/gorei-spiriti-elementali/id6835092844"},
+    {"@type":"SoftwareApplication","name":"Dendere IPTV","applicationCategory":"Entertainment","operatingSystem":"iOS, iPadOS, Android, Fire TV","url":"https://apps.apple.com/it/app/dendere-iptv/id6831948163"}
+  ]
+}
+</script>
+
 <style>
   :root {
-    --bg: #f5f5f7; --card: #ffffff; --ink: #1d1d1f; --muted: #6e6e73;
-    --line: #e3e3e8; --accent: #0071e3; --accent-ink: #ffffff; --chip: #f0f0f3;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #000; --card: #1c1c1e; --ink: #f5f5f7; --muted: #a1a1a6;
-            --line: #2c2c2e; --accent: #2997ff; --chip: #2c2c2e; }
+    --shu: #b8412c; --shu-dark: #8e2f1f; --vermilion: #c14a34;
+    --cream: #f8efdc; --cream-2: #fbf5e7; --paper: #f3e7cf;
+    --wood: #6b4427; --wood-dark: #4a2f1d;
+    --ink: #3a281c; --muted: #6b5744;
+    --indigo: #33507a; --gold: #d9a441;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; color: var(--ink);
-         background: linear-gradient(rgba(20,10,20,.45), rgba(20,10,20,.15) 40%, rgba(20,10,20,.35)) fixed, #2a1a1a url(sfondo.jpg) center / cover fixed no-repeat;
-         font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-         -webkit-font-smoothing: antialiased; }
-  header { text-align: center; padding: 96px 24px 56px; color: #fff; text-shadow: 0 2px 12px rgba(40,10,40,.55); }
-  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px; }
-  header p { color: rgba(255,255,255,.92); font-size: 21px; margin: 0 auto; max-width: 620px; }
-  nav { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
-  nav button { border: 1px solid rgba(255,255,255,.5); background: rgba(40,10,30,.45); color: #fff; text-shadow: none;
-               -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-               font: inherit; font-size: 15px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
-  nav button[aria-pressed="true"] { background: #fff; color: #3a1630; border-color: #fff; }
-  main { max-width: 1120px; margin: 0 auto; padding: 0 24px 80px;
-         display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
-  .app { background: color-mix(in srgb, var(--card) 94%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 22px; padding: 26px; display: flex; flex-direction: column;
-         box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 24px rgba(0,0,0,.05); }
-  .top { display: flex; gap: 16px; align-items: center; margin-bottom: 14px; }
-  .top img { width: 72px; height: 72px; border-radius: 16px; flex: none;
-             box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
-  .top h2 { font-size: 20px; line-height: 1.2; margin: 0 0 4px; }
-  .chip { display: inline-block; font-size: 13px; color: var(--muted); background: var(--chip);
-          padding: 2px 10px; border-radius: 999px; }
-  .app p { color: var(--muted); margin: 0 0 20px; flex: 1; }
-  .actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .btn { background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600;
-         font-size: 15px; padding: 9px 18px; border-radius: 999px; }
-  .btn:hover { filter: brightness(1.08); }
-  .link { color: var(--accent); text-decoration: none; font-size: 15px; }
-  .link:hover { text-decoration: underline; }
-  .app[hidden] { display: none; }
-  .nota { font-size: 14px; margin: 16px 0 0 !important; flex: 0 !important; }
-  .nota code { color: var(--ink); font-size: 14px; }
-  .nota { color: var(--muted); background: var(--chip); border-radius: 14px; padding: 14px 16px; }
-  .nota ol { margin: 8px 0; padding-left: 20px; }
-  button.btn { border: 0; font-family: inherit; cursor: pointer; }
+  html { scroll-behavior: smooth; max-width: 100%; }
+  body {
+    margin: 0; max-width: 100%; color: var(--ink);
+    background:
+      linear-gradient(180deg, rgba(38,18,16,.10) 0%, rgba(38,18,16,.34) 38%, rgba(32,18,20,.84) 72%, #2a1a16 100%),
+      radial-gradient(900px 420px at 50% 32%, rgba(255,180,110,.10), transparent 62%),
+      radial-gradient(1100px 480px at 50% -8%, rgba(255,196,120,.20), transparent 62%),
+      #2a1a16 url(sfondo.jpg) center top / cover fixed no-repeat;
+    font: 16.5px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, .chip { font-family: "Shippori Mincho", Georgia, "Times New Roman", serif; }
 
-  /* Schede a forma di tempio: tetto vero (illustrazione CC0 di rawpixel), colonne rosse, basamento di pietra */
-  main { row-gap: 190px; column-gap: 150px; padding: 170px 90px 100px;
-         grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); }
-  body { overflow-x: hidden; }
-  .app { position: relative; overflow: visible; border-radius: 0;
-         background: #fbf6ea; color: #2a2a2a;
-         border: 2px solid #2b1d1a; border-left: 14px solid #e3735a; border-right: 14px solid #e3735a;
-         box-shadow: inset 2px 0 0 #2b1d1a, inset -2px 0 0 #2b1d1a, 0 20px 30px rgba(30,10,30,.35); }
-  .app::before { content: ""; position: absolute; z-index: 2; left: -14%; right: -14%; top: 0;
-         aspect-ratio: 1220 / 318; transform: translateY(-76%);
-         background: url(tetto-tempio.png) center bottom / 100% 100% no-repeat;
-         filter: drop-shadow(0 16px 10px rgba(40,15,10,.45)); pointer-events: none; }
-  .app { padding-top: calc(8% + 24px); }
-  .app::after { content: ""; position: absolute; left: -22px; right: -22px; bottom: -22px; height: 20px;
-         background: linear-gradient(#c9c5bb, #a7a39a); border: 2px solid #2b1d1a; border-radius: 2px; }
-  @media (max-width: 520px) { main { padding-left: 56px; padding-right: 56px; } }
-  .app p { color: #5a5550; }
-  .app .chip { background: #f3e1d6; color: #8a3f2c; }
-  footer { text-align: center; color: rgba(255,255,255,.85); font-size: 14px; padding: 0 24px 48px; }
-  footer a { color: inherit; }
+  .skip { position: absolute; left: 14px; top: -56px; z-index: 30;
+          background: var(--cream); color: #7a2a1b; font-weight: 600;
+          padding: 9px 16px; border-radius: 10px; text-decoration: none;
+          transition: top .2s ease; }
+  .skip:focus { top: 14px; }
+
+  /* ===== Header ===== */
+  header { position: relative; text-align: center; padding: 84px 24px 26px; color: #fff; }
+  .torii { width: 112px; height: auto; margin: 0 auto 16px;
+           filter: drop-shadow(0 8px 12px rgba(30,8,10,.5)); }
+  h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 700; line-height: 1.1;
+       letter-spacing: .02em; margin: 0 0 14px;
+       text-shadow: 0 3px 18px rgba(30,8,10,.65); }
+  header p { color: rgba(255,246,232,.95); font-size: 19px; margin: 0 auto;
+             max-width: 640px; text-shadow: 0 2px 10px rgba(30,8,10,.55); }
+  nav { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+  nav button {
+    border: 1px solid rgba(255,244,225,.55); background: rgba(58,28,22,.42); color: #fff8ec;
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    font: inherit; font-size: 15px; padding: 8px 18px; border-radius: 999px; cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+  }
+  nav button:hover { background: rgba(90,42,30,.55); }
+  nav button[aria-pressed="true"] { background: var(--cream); color: #7a2a1b;
+    border-color: var(--cream); font-weight: 600; }
+  nav button:focus-visible, .btn:focus-visible, .link:focus-visible {
+    outline: 3px solid var(--gold); outline-offset: 3px; }
+
+  .petal { position: absolute; top: 14%; width: 15px; opacity: .8; pointer-events: none;
+           animation: drift 12s ease-in-out infinite; }
+  .petal.p2 { left: 18%; animation-delay: -3s; }
+  .petal.p3 { left: 44%; animation-delay: -7s; width: 11px; }
+  .petal.p4 { left: 68%; animation-delay: -5s; }
+  .petal.p5 { left: 84%; animation-delay: -9s; width: 12px; }
+  @keyframes drift {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    50%  { transform: translate(14px, 34px) rotate(160deg); }
+    100% { transform: translate(-8px, 70px) rotate(320deg); }
+  }
+
+  /* ===== Griglia delle casette ===== */
+  main { max-width: 1080px; margin: 0 auto; padding: 118px 26px 92px;
+         display: grid; gap: 88px 28px;
+         grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+  @media (min-width: 900px) { main { max-width: 980px; gap: 92px 44px;
+            grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { main { padding: 100px 34px 74px; gap: 82px 18px; } }
+
+  article.app {
+    position: relative; display: flex; flex-direction: column; color: var(--ink);
+    background:
+      linear-gradient(180deg, rgba(255,255,255,.40), rgba(255,255,255,0) 32%),
+      repeating-linear-gradient(90deg, rgba(120,80,40,.05) 0 2px, transparent 2px 9px),
+      var(--cream);
+    border: 2px solid var(--wood-dark); border-radius: 10px;
+    padding: 102px 22px 26px;
+    box-shadow:
+      inset 16px 0 0 var(--vermilion), inset -16px 0 0 var(--vermilion),
+      inset 0 15px 0 var(--wood-dark), inset 0 -15px 0 var(--wood-dark),
+      inset 0 0 0 2px var(--wood-dark),
+      inset 0 14px 20px -14px rgba(70,30,10,.6),
+      0 26px 36px rgba(28,10,8,.45);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  article.app:hover { transform: translateY(-5px);
+    box-shadow:
+      inset 16px 0 0 var(--vermilion), inset -16px 0 0 var(--vermilion),
+      inset 0 15px 0 var(--wood-dark), inset 0 -15px 0 var(--wood-dark),
+      inset 0 0 0 2px var(--wood-dark),
+      inset 0 14px 20px -14px rgba(70,30,10,.6),
+      0 34px 44px rgba(28,10,8,.55);
+  }
+
+  /* Tetto del tempio sopra la casa */
+  article.app::before {
+    content: ""; position: absolute; z-index: 3; left: -7%; right: -7%; top: 0;
+    aspect-ratio: 1220 / 318; transform: translateY(-80%);
+    background: url(tetto-tempio.png) center bottom / 100% 100% no-repeat;
+    filter: drop-shadow(0 14px 10px rgba(40,15,8,.5));
+    pointer-events: none;
+  }
+  /* Basamento di pietra a due gradini */
+  article.app::after {
+    content: ""; position: absolute; z-index: 1; left: -24px; right: -24px; bottom: -24px; height: 26px;
+    background: linear-gradient(#d8d1c2 0 9px, #b0a894 9px 18px, #8b8372 18px 26px);
+    border: 2px solid #4a3a2c; border-top-color: #6a5a44; border-radius: 3px;
+    box-shadow: 0 10px 14px rgba(20,8,6,.4);
+    pointer-events: none;
+  }
+
+  /* Lanterna in pietra/rosso accanto all'ingresso */
+  .toro { position: absolute; z-index: 4; right: -15px; bottom: -26px; width: 40px; height: 86px;
+          filter: drop-shadow(0 6px 8px rgba(25,8,6,.4)); }
+  .toro.stone { right: auto; left: -17px; bottom: -24px; }
+
+  .room { flex: 1; display: flex; flex-direction: column;
+          background: var(--cream-2); border: 1px solid #dcc6a2; border-radius: 12px;
+          padding: 16px 16px 14px; box-shadow: inset 0 2px 8px rgba(120,80,40,.12); }
+
+  .top { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+  .top img { width: 70px; height: 70px; border-radius: 16px; flex: none;
+             box-shadow: 0 0 0 3px #fff7ea, 0 0 0 5px var(--wood), 0 10px 14px rgba(70,35,15,.35); }
+  .top h2 { font-size: 19px; line-height: 1.25; font-weight: 600; margin: 0 0 5px; color: var(--ink); }
+  .top h2::after { content: ""; display: inline-block; width: 14px; height: 14px; margin-left: 7px;
+                   border-radius: 4px; background: var(--shu); vertical-align: -1px;
+                   box-shadow: inset 0 0 0 3px var(--cream); }
+  .chip { display: inline-block; font-size: 12.5px; font-weight: 600; color: #8a3a26;
+          background: #f2ddc4; border: 1px solid #e3c4a3; padding: 2px 10px; border-radius: 999px; }
+
+  .app p { color: var(--muted); margin: 0 0 16px; font-size: 15px; }
+  .hl { color: #8a3a26; font-weight: 600; }
+
+  .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+             margin-top: auto; padding-top: 14px; }
+  .btn { display: inline-flex; align-items: center; background: var(--shu); color: #fff;
+         text-decoration: none; font-weight: 600; font-size: 14.5px; padding: 9px 18px;
+         border-radius: 999px; border: 0; font-family: inherit; cursor: pointer;
+         box-shadow: inset 0 0 0 1px var(--shu-dark), 0 5px 12px rgba(140,40,20,.35);
+         transition: background .2s ease, transform .2s ease; }
+  .btn:hover { background: var(--shu-dark); transform: translateY(-1px); }
+  .btn.alt { background: #f3e3c6; color: #7a2a1b;
+             box-shadow: inset 0 0 0 1px #c99a63, 0 5px 10px rgba(120,70,20,.25); }
+  .btn.alt:hover { background: #ecd6b2; }
+  .link { color: var(--indigo); text-decoration: none; font-size: 14.5px; font-weight: 600; }
+  .link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  .nota { font-size: 13.5px; color: #5c4632; background: var(--paper);
+          border: 1px dashed #b98a5a; border-radius: 12px; padding: 12px 14px; margin: 14px 0 0; }
+  .nota code { background: #fff7ea; padding: 1px 6px; border-radius: 6px; color: #7a2a1b; font-weight: 700; }
+  .app[hidden] { display: none; }
+
+  /* Entrata dolce delle casette all'apertura della pagina */
+  article.app { animation: rise .55s ease backwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); }
+                    to   { opacity: 1; transform: none; } }
+
+  /* ===== Footer con onda seigaiha ===== */
+  footer { position: relative; text-align: center; color: rgba(255,244,225,.88);
+           font-size: 13.5px; padding: 26px 24px 46px; }
+  .waves { height: 34px; margin: 0 auto 16px; max-width: 520px;
+           background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cg fill='none' stroke='%23e8b46a' stroke-opacity='.35' stroke-width='1.4'%3E%3Cpath d='M0 30a15 15 0 0 1 30 0'/%3E%3Cpath d='M30 30a15 15 0 0 1 30 0'/%3E%3Cpath d='M15 15a15 15 0 0 1 30 0'/%3E%3Cpath d='M-15 15a15 15 0 0 1 30 0'/%3E%3Cpath d='M45 15a15 15 0 0 1 30 0'/%3E%3C/g%3E%3C/svg%3E") repeat-x bottom / auto 100%; }
+  footer a { color: #ffd9a0; }
+  footer .credits { margin-top: 10px; color: rgba(255,244,225,.65); font-size: 12.5px; }
+  footer .credits a { color: rgba(255,220,170,.85); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    article.app { animation: none; }
+    .petal { animation: none; }
+    * { transition: none !important; }
+  }
 </style>
 </head>
 <body>
+<a class="skip" href="#apps">Salta alle app</a>
+
 <header>
+  <svg class="torii" viewBox="0 0 120 58" aria-hidden="true">
+    <g fill="#b8412c" stroke="#7a2a1b" stroke-width="1.5">
+      <path d="M4 10 Q60 -2 116 10 L116 16 Q60 6 4 16 Z"/>
+      <rect x="10" y="22" width="100" height="7" rx="2"/>
+      <rect x="28" y="16" width="11" height="38" rx="2"/>
+      <rect x="81" y="16" width="11" height="38" rx="2"/>
+      <rect x="14" y="34" width="92" height="6" rx="2"/>
+    </g>
+  </svg>
+  <svg class="petal p2" viewBox="0 0 20 16" aria-hidden="true"><path d="M10 1C14 3 18 6 18 10c0 3-3 5-8 5S2 13 2 10c0-4 4-7 8-9z" fill="#f6c9d2"/></svg>
+  <svg class="petal p3" viewBox="0 0 20 16" aria-hidden="true"><path d="M10 1C14 3 18 6 18 10c0 3-3 5-8 5S2 13 2 10c0-4 4-7 8-9z" fill="#f3b8c6"/></svg>
+  <svg class="petal p4" viewBox="0 0 20 16" aria-hidden="true"><path d="M10 1C14 3 18 6 18 10c0 3-3 5-8 5S2 13 2 10c0-4 4-7 8-9z" fill="#f6c9d2"/></svg>
+  <svg class="petal p5" viewBox="0 0 20 16" aria-hidden="true"><path d="M10 1C14 3 18 6 18 10c0 3-3 5-8 5S2 13 2 10c0-4 4-7 8-9z" fill="#f0aebf"/></svg>
+
   <h1>Le mie app</h1>
   <p>App semplici e curate per iPhone, iPad, Mac, Android e Fire TV. Scegli quella che ti serve e scaricala.</p>
   <nav aria-label="Filtra per dispositivo">
@@ -87,92 +251,152 @@
   </nav>
 </header>
 
-<main>
+<main id="apps" aria-label="Elenco delle app">
   <article class="app" data-d="mac">
-    <div class="top"><img src="icone/dock-finestre.png" alt="">
-      <div><h2>Dock Finestre</h2><span class="chip">Mac · Utility</span></div></div>
-    <p>Il Dock del Mac che funziona come la barra di Windows: clic per ridurre a icona e riaprire, anteprima delle finestre al passaggio del mouse.</p>
-    <div class="actions">
-      <a class="btn" href="https://github.com/DanLadinetti/DockFinestre/releases/latest/download/DockFinestre.dmg">Scarica per Mac</a>
-      <a class="link" href="https://github.com/DanLadinetti/DockFinestre">Scopri di più</a>
+    <svg class="toro stone" aria-hidden="true"><use href="#toro-stone"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/dock-finestre.png" alt="Icona dell'app Dock Finestre">
+        <div><h2>Dock Finestre</h2><span class="chip">Mac · Utility</span></div></div>
+      <p>Il Dock del Mac che funziona come la barra di Windows: clic per ridurre a icona e riaprire, anteprima delle finestre al passaggio del mouse.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/DanLadinetti/DockFinestre/releases/latest/download/DockFinestre.dmg">Scarica per Mac</a>
+        <a class="link" href="https://github.com/DanLadinetti/DockFinestre">Scopri di più</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/dendere-scadenzario.png" alt="">
-      <div><h2>Dendere Scadenzario</h2><span class="chip">iPhone · Produttività</span></div></div>
-    <p>Ti ricorda tutto quello che scade: bollo e assicurazione dell'auto, revisione, bollette, documenti, abbonamenti, visite mediche e garanzie.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/dendere-scadenzario/id6834526286">Scarica sull'App Store</a>
-      <a class="link" href="https://danladinetti.github.io/dendere-scadenzario/supporto.html">Supporto</a>
+    <svg class="toro" aria-hidden="true"><use href="#toro-red"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/dendere-scadenzario.png" alt="Icona di Dendere Scadenzario">
+        <div><h2>Dendere Scadenzario</h2><span class="chip">iPhone · Produttività</span></div></div>
+      <p>Ti ricorda tutto quello che scade: bollo e assicurazione dell'auto, revisione, bollette, documenti, abbonamenti, visite mediche e garanzie.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/dendere-scadenzario/id6834526286">Scarica sull'App Store</a>
+        <a class="link" href="https://danladinetti.github.io/dendere-scadenzario/supporto.html">Supporto</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/dendere-radio.png" alt="">
-      <div><h2>Dendere Radio</h2><span class="chip">iPhone e iPad · Musica</span></div></div>
-    <p>La radiosveglia che ti sveglia con la tua radio preferita o con il tuo podcast, senza premere nessun tasto, come una volta.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/dendere-radio/id6833900852">Scarica sull'App Store</a>
-      <a class="link" href="https://danladinetti.github.io/dendere-radio/supporto.html">Supporto</a>
+    <svg class="toro stone" aria-hidden="true"><use href="#toro-stone"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/dendere-radio.png" alt="Icona di Dendere Radio">
+        <div><h2>Dendere Radio</h2><span class="chip">iPhone e iPad · Musica</span></div></div>
+      <p>La radiosveglia che ti sveglia con la tua radio preferita o con il tuo podcast, senza premere nessun tasto, come una volta.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/dendere-radio/id6833900852">Scarica sull'App Store</a>
+        <a class="link" href="https://danladinetti.github.io/dendere-radio/supporto.html">Supporto</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/invader-radar-mappa-e-avvisi.png" alt="">
-      <div><h2>Invader Radar</h2><span class="chip">iPhone · Mappe e avvisi</span></div></div>
-    <p>Il telefono ti avvisa quando passi vicino a un invader che non hai ancora flashato, a Parigi, Roma, Londra e in tante altre città.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/invader-radar-mappa-e-avvisi/id6840758347">Scarica sull'App Store</a>
-      <a class="link" href="https://danladinetti.github.io/invader-radar/supporto.html">Supporto</a>
+    <svg class="toro" aria-hidden="true"><use href="#toro-red"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/invader-radar-mappa-e-avvisi.png" alt="Icona di Invader Radar">
+        <div><h2>Invader Radar</h2><span class="chip">iPhone · Mappe e avvisi</span></div></div>
+      <p>Il telefono ti avvisa quando passi vicino a un invader che non hai ancora flashato, a Parigi, Roma, Londra e in tante altre città.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/invader-radar-mappa-e-avvisi/id6840758347">Scarica sull'App Store</a>
+        <a class="link" href="https://danladinetti.github.io/invader-radar/supporto.html">Supporto</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/foto-al-sicuro.png" alt="">
-      <div><h2>Foto al Sicuro</h2><span class="chip">iPhone · Foto e video</span></div></div>
-    <p>Copia in automatico foto e video dell'iPhone sul tuo NAS di casa: Synology, QNAP, UGREEN, Nextcloud o qualsiasi server WebDAV.<br><strong>Serve un NAS o un server con WebDAV.</strong></p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/foto-al-sicuro/id6837834656">Scarica sull'App Store</a>
+    <svg class="toro stone" aria-hidden="true"><use href="#toro-stone"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/foto-al-sicuro.png" alt="Icona di Foto al Sicuro">
+        <div><h2>Foto al Sicuro</h2><span class="chip">iPhone · Foto e video</span></div></div>
+      <p>Copia in automatico foto e video dell'iPhone sul tuo NAS di casa: Synology, QNAP, UGREEN, Nextcloud o qualsiasi server WebDAV.<br><strong class="hl">Serve un NAS o un server con WebDAV.</strong></p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/foto-al-sicuro/id6837834656">Scarica sull'App Store</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/inquilino-sicuro.png" alt="">
-      <div><h2>Inquilino Sicuro</h2><span class="chip">iPhone · Casa</span></div></div>
-    <p>Prima di firmare un affitto, scopri com'è il proprietario: recensioni anonime di chi ha già vissuto in quella casa, in tutta Italia.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/inquilino-sicuro/id6838090551">Scarica sull'App Store</a>
-      <a class="link" href="https://danladinetti.github.io/inquilino-sicuro/">Supporto</a>
+    <svg class="toro" aria-hidden="true"><use href="#toro-red"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/inquilino-sicuro.png" alt="Icona di Inquilino Sicuro">
+        <div><h2>Inquilino Sicuro</h2><span class="chip">iPhone · Casa</span></div></div>
+      <p>Prima di firmare un affitto, scopri com'è il proprietario: recensioni anonime di chi ha già vissuto in quella casa, in tutta Italia.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/inquilino-sicuro/id6838090551">Scarica sull'App Store</a>
+        <a class="link" href="https://danladinetti.github.io/inquilino-sicuro/">Supporto</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone">
-    <div class="top"><img src="icone/gorei-spiriti-elementali.png" alt="">
-      <div><h2>Gorei – Spiriti elementali</h2><span class="chip">iPhone · Giochi</span></div></div>
-    <p>Un animaletto virtuale da accudire: scegli il tuo spirito tra cinque elementi, guardalo nascere dall'uovo e crescilo giorno dopo giorno.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/gorei-spiriti-elementali/id6835092844">Scarica sull'App Store</a>
-      <a class="link" href="https://danladinetti.github.io/gorei/supporto.html">Supporto</a>
+    <svg class="toro stone" aria-hidden="true"><use href="#toro-stone"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/gorei-spiriti-elementali.png" alt="Icona di Gorei – Spiriti elementali">
+        <div><h2>Gorei – Spiriti elementali</h2><span class="chip">iPhone · Giochi</span></div></div>
+      <p>Un animaletto virtuale da accudire: scegli il tuo spirito tra cinque elementi, guardalo nascere dall'uovo e crescilo giorno dopo giorno.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/gorei-spiriti-elementali/id6835092844">Scarica sull'App Store</a>
+        <a class="link" href="https://danladinetti.github.io/gorei/supporto.html">Supporto</a>
+      </div>
     </div>
   </article>
 
   <article class="app" data-d="iphone firetv android">
-    <div class="top"><img src="icone/dendere-iptv.png" alt="">
-      <div><h2>Dendere IPTV</h2><span class="chip">iPhone, iPad, Android e Fire TV · Intrattenimento</span></div></div>
-    <p>Un lettore semplice e veloce per le playlist IPTV del tuo provider. Non contiene canali: usa solo quelli che hai già.</p>
-    <div class="actions">
-      <a class="btn" href="https://apps.apple.com/it/app/dendere-iptv/id6831948163">Scarica sull'App Store</a>
-      <a class="btn" href="https://github.com/DanLadinetti/dendere-iptv/releases/latest/download/DendereIPTV.apk">Scarica per Android</a>
-      <a class="link" href="https://danladinetti.github.io/dendere-iptv/supporto.html">Supporto</a>
-    </div>
-    <div class="nota">
-      <strong>Per la Fire TV Stick:</strong> apri l'app <em>Downloader</em> (gratis nell'Appstore della Fire TV), scrivi <code>5592619</code> nella barra di ricerca e premi <em>Vai</em>. Dendere IPTV si scarica: poi premi <em>Installa</em>.
+    <svg class="toro" aria-hidden="true"><use href="#toro-red"/></svg>
+    <div class="room">
+      <div class="top"><img src="icone/dendere-iptv.png" alt="Icona di Dendere IPTV">
+        <div><h2>Dendere IPTV</h2><span class="chip">iPhone, iPad, Android e Fire TV · Intrattenimento</span></div></div>
+      <p>Un lettore semplice e veloce per le playlist IPTV del tuo provider. <strong class="hl">Non contiene canali: usa solo quelli che hai già.</strong></p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/it/app/dendere-iptv/id6831948163">Scarica sull'App Store</a>
+        <a class="btn alt" href="https://github.com/DanLadinetti/dendere-iptv/releases/latest/download/DendereIPTV.apk">Scarica per Android</a>
+        <a class="link" href="https://danladinetti.github.io/dendere-iptv/supporto.html">Supporto</a>
+      </div>
+      <div class="nota">
+        <strong>Per la Fire TV Stick:</strong> apri l'app <em>Downloader</em> (gratis nell'Appstore della Fire TV), scrivi <code>5592619</code> nella barra di ricerca e premi <em>Vai</em>. Dendere IPTV si scarica: poi premi <em>Installa</em>.
+      </div>
     </div>
   </article>
 </main>
 
-<footer>© 2026 Daniele Ladinetti · <a href="https://apps.apple.com/it/developer/id6831948165">Tutte le app sull'App Store</a><br><small>Foto di sfondo: <a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset,_Miyajima,_Japan,_20240816_1829_4161.jpg">Jakub Hałun</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a> · Tetto: illustrazione CC0 di rawpixel</small></footer>
+<footer>
+  <div class="waves" aria-hidden="true"></div>
+  © 2026 Daniele Ladinetti ·
+  <a href="https://apps.apple.com/it/developer/id6831948165">Tutte le app sull'App Store</a> ·
+  <a href="https://github.com/DanLadinetti">GitHub</a>
+  <div class="credits">Foto di sfondo: <a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset,_Miyajima,_Japan,_20240816_1829_4161.jpg">Jakub Hałun</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a> · Tetto: illustrazione CC0 di rawpixel</div>
+</footer>
+
+<!-- Definizioni grafiche: lanterne tōrō -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="toro-red" viewBox="0 0 40 86">
+      <g stroke="#5a2418" stroke-width="1.4">
+        <rect x="12" y="78" width="16" height="6" rx="1" fill="#a89f8c"/>
+        <rect x="16" y="56" width="8" height="22" fill="#c14a34"/>
+        <rect x="9" y="34" width="22" height="22" rx="2" fill="#c14a34"/>
+        <rect x="13" y="38" width="5" height="14" fill="#f8efdc"/>
+        <rect x="22" y="38" width="5" height="14" fill="#f8efdc"/>
+        <path d="M6 34 Q20 23 34 34 L31 29 Q20 21 9 29 Z" fill="#8e2f1f"/>
+        <rect x="18" y="15" width="4" height="9" fill="#8e2f1f"/>
+        <circle cx="20" cy="13" r="3.2" fill="#d9a441"/>
+      </g>
+    </symbol>
+    <symbol id="toro-stone" viewBox="0 0 40 86">
+      <g stroke="#4a4238" stroke-width="1.4">
+        <rect x="12" y="78" width="16" height="6" rx="1" fill="#8b8372"/>
+        <rect x="16" y="56" width="8" height="22" fill="#b0a894"/>
+        <rect x="9" y="34" width="22" height="22" rx="2" fill="#b0a894"/>
+        <rect x="13" y="38" width="5" height="14" fill="#e9e2d2"/>
+        <rect x="22" y="38" width="5" height="14" fill="#e9e2d2"/>
+        <path d="M6 34 Q20 23 34 34 L31 29 Q20 21 9 29 Z" fill="#7d7564"/>
+        <rect x="18" y="15" width="4" height="9" fill="#7d7564"/>
+        <circle cx="20" cy="13" r="3.2" fill="#8b8372"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
 
 <script>
   const buttons = document.querySelectorAll('nav button');
@@ -182,6 +406,7 @@
       a.hidden = b.dataset.f !== 'tutte' && !a.dataset.d.split(' ').includes(b.dataset.f);
     });
   }));
+
 </script>
 </body>
 </html>
