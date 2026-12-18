@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150">
+  <defs>
+    <pattern id="tegole" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#4a5f86"/>
+      <path d="M0 10 Q7 2 14 10" fill="none" stroke="#2e3d5c" stroke-width="2"/>
+      <line x1="7" y1="0" x2="7" y2="6" stroke="#6b7fa6" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <!-- piano alto: frontone con medaglione -->
+  <path d="M120 92 L200 26 L280 92z" fill="#22335a"/>
+  <path d="M128 92 L200 34 L272 92" fill="none" stroke="#d98a2b" stroke-width="5"/>
+  <circle cx="200" cy="66" r="13" fill="#e7b649" stroke="#a8731c" stroke-width="3"/>
+  <circle cx="200" cy="66" r="5" fill="none" stroke="#a8731c" stroke-width="2"/>
+  <!-- colmo e pinnacolo -->
+  <path d="M84 70 Q140 62 200 22 Q260 62 316 70 L304 74 Q252 68 200 34 Q148 68 96 74z" fill="#2e3d5c"/>
+  <rect x="195" y="8" width="10" height="16" rx="3" fill="#2e3d5c"/>
+  <circle cx="200" cy="7" r="5" fill="#2e3d5c"/>
+
+  <!-- gronda principale curva, a tegole -->
+  <path d="M6 112 Q40 118 70 96 L120 84 L280 84 L330 96 Q360 118 394 112 L384 126 Q350 130 326 112 L74 112 Q50 130 16 126z"
+        fill="url(#tegole)" stroke="#22335a" stroke-width="3" stroke-linejoin="round"/>
+  <!-- bordo della gronda -->
+  <path d="M16 126 Q50 130 74 112 L326 112 Q350 130 384 126 L380 134 Q348 138 322 120 L78 120 Q52 138 20 134z" fill="#22335a"/>
+  <!-- trave di legno sotto la gronda -->
+  <rect x="40" y="132" width="320" height="10" fill="#c9782a"/>
+  <g fill="#8a4f18">
+    <rect x="58" y="134" width="6" height="6"/><rect x="118" y="134" width="6" height="6"/>
+    <rect x="178" y="134" width="6" height="6"/><rect x="216" y="134" width="6" height="6"/>
+    <rect x="276" y="134" width="6" height="6"/><rect x="336" y="134" width="6" height="6"/>
+  </g>
+</svg>
