@@ -60,12 +60,13 @@
          background: #fbf6ea; color: #2a2a2a;
          border: 2px solid #2b1d1a; border-left: 14px solid #e3735a; border-right: 14px solid #e3735a;
          box-shadow: inset 2px 0 0 #2b1d1a, inset -2px 0 0 #2b1d1a, 0 20px 30px rgba(30,10,30,.35); }
-  .app::before { content: ""; position: absolute; left: -12%; right: -12%; bottom: calc(100% - 6px);
+  .app::before { content: ""; position: absolute; z-index: 2; left: -12%; right: -12%; bottom: calc(100% - 9%);
          aspect-ratio: 1220 / 300; background: url(tetto-tempio.png) center bottom / 100% 100% no-repeat;
          pointer-events: none; }
   .app::after { content: ""; position: absolute; left: -22px; right: -22px; bottom: -22px; height: 20px;
          background: linear-gradient(#c9c5bb, #a7a39a); border: 2px solid #2b1d1a; border-radius: 2px; }
   @media (max-width: 520px) { main { padding-left: 40px; padding-right: 40px; } }
+  .app { padding-top: calc(26px + 9%); }
   .app p { color: #5a5550; }
   .app .chip { background: #f3e1d6; color: #8a3f2c; }
   footer { text-align: center; color: rgba(255,255,255,.85); font-size: 14px; padding: 0 24px 48px; }
